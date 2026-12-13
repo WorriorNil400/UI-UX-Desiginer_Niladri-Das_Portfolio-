@@ -1,0 +1,454 @@
+{
+  "site": {
+    "brandName": "NILADRI DAS",
+    "brandTag": "UI/UX DESIGNER PORTFOLIO",
+    "heroBadge": "Currently Studying UI/UX Design • Seeking UI/UX Designer Roles",
+    "heroTitle": "UI/UX Design Reimagined",
+    "heroSubtitle": "I am Niladri Das — combining UI/UX product design, analytical user insights, editorial photography, and fine-art illustration into unforgettable digital experiences.",
+    "heroPrimaryCta": "Explore 3D Showcase",
+    "heroSecondaryCta": "About Niladri & CV",
+    "workflowHeading": "Interactive 3D Creative Workflow",
+    "workflowSubheading": "Every project blends data-backed user empathy with expressive visual storytelling and interactive craft.",
+    "showcaseHeading": "Curated Works & Disciplines",
+    "showcaseSubheading": "Switch between the 3 creative segments below, spin the 3D rotating showcase, and click any piece to enlarge and inspect full project details.",
+    "footerNote": "© 2026 Niladri Das • Aspiring UI/UX Designer • Kolkata, India",
+    "adminPin": ""
+  },
+  "adminAuth": {
+    "email": "niladrid247@gmail.com",
+    "passwordHash": "bf81c9f8b29c54686fbfbed2227325a5609e1150fda02611df84b93280955326"
+  },
+  "profile": {
+    "fullName": "Niladri Das",
+    "headline": "Aspiring UI/UX Designer | MBA in Marketing & Technology | Data Analyst & Visual Storyteller",
+    "statusText": "Currently Studying UI/UX Designer Course — Open to UI/UX Designer Positions",
+    "phone": "(+91) - 9433301022",
+    "email": "niladrid247@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/niladri-das-485190220/",
+    "instagram": "https://www.instagram.com/worrior_nil?utm_source=qr&dmpr=MTJiZXcyZ3ptNW90Zw==",
+    "location": "Barrackpore, Kolkata.",
+    "bio": "Motivated aspiring UI/UX Designer currently pursuing a comprehensive UI/UX Designer Course, backed by an MBA in Marketing and Technology Management (96.7%) and hands-on Data Analytics experience in Python, Power BI, and Tableau. Passionate about Photography and Drawing, bringing strong visual composition, user empathy, and data-driven problem-solving to modern product design teams.",
+    "avatarUrl": "/uploads/profile/Niladri_Das_Formal_Image_optimized_90-1796578418042.jpg",
+    "personalPhotos": [
+      {
+        "id": "prof-1796578418057",
+        "url": "/uploads/profile/Niladri_Das_Formal_Image_optimized_90-1796578418042.jpg",
+        "caption": "Niladri_Das_Formal_Image_optimized_90"
+      }
+    ],
+    "education": [
+      {
+        "id": "edu-1",
+        "degree": "UI/UX Designer Course",
+        "institution": "OmniSkill-Hub",
+        "score": "In Progress",
+        "year": "2027"
+      },
+      {
+        "id": "edu-2",
+        "degree": "MBA in Marketing and Technology Management",
+        "institution": "Institute of Engineering and Management",
+        "score": "96.7%",
+        "year": "2025"
+      },
+      {
+        "id": "edu-3",
+        "degree": "BBA in Marketing",
+        "institution": "University of Engineering and Management",
+        "score": "95.5%",
+        "year": "2023"
+      },
+      {
+        "id": "edu-4",
+        "degree": "Class XII",
+        "institution": "Bholananda National Vidyalaya",
+        "score": "85.5%",
+        "year": "2020"
+      },
+      {
+        "id": "edu-5",
+        "degree": "Class X",
+        "institution": "Bholananda National Vidyalaya",
+        "score": "60.5%",
+        "year": "2018"
+      }
+    ],
+    "internships": [
+      {
+        "id": "int-1",
+        "company": "Unified Mentor",
+        "role": "Data Analyst Intern",
+        "bullets": [
+          "Data Collection and Cleaning: Gathered, preprocessed, and organized raw datasets to ensure accuracy and usability.",
+          "Data Analysis and Visualization: Performed statistical analysis and created interactive dashboards and reports to surface trends.",
+          "Collaboration and Reporting: Delivered actionable insights to support data-driven team decisions."
+        ]
+      },
+      {
+        "id": "int-2",
+        "company": "Unified Mentor",
+        "role": "MIS Executive Internship",
+        "bullets": [
+          "Data Management & Automation: Extracted, cleaned, and analyzed large datasets using Advanced Excel (Pivot Tables, Power Query).",
+          "Visualization: Designed daily, weekly, and monthly MIS dashboards in Power BI and Tableau for senior management."
+        ]
+      },
+      {
+        "id": "int-3",
+        "company": "MedTourEasy",
+        "role": "Data Analyst Trainee",
+        "bullets": [
+          "Analyzed cosmetic product datasets (brands, pricing, ratings) using Python to uncover consumer preferences.",
+          "Built visual dashboards with Pandas, Matplotlib, and Seaborn to support stakeholder decisions.",
+          "Conducted Exploratory Data Analysis (EDA) and created a Cosmetic Index Matrix correlating product attributes and market success."
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "id": "exp-1",
+        "company": "SunKnowledge (KPO)",
+        "role": "Process Associate",
+        "duration": "3 to 4 Months",
+        "notes": "Experience in Full Night Shift operations"
+      },
+      {
+        "id": "exp-2",
+        "company": "Wipro (BPO)",
+        "role": "Customer Care Associate",
+        "duration": "June 2025 to July 2026",
+        "notes": "Full Night Shift client support & communication excellence"
+      }
+    ],
+    "courses": [
+      {
+        "id": "crs-1",
+        "title": "UI/UX Designer Course (Currently Studying)",
+        "provider": "OmniSkill-Hub"
+      },
+      {
+        "id": "crs-2",
+        "title": "Data Analyst Internship Certificate",
+        "provider": "Unified Mentor"
+      },
+      {
+        "id": "crs-3",
+        "title": "Data Analytics Trainee Certificate",
+        "provider": "MedTourEasy"
+      },
+      {
+        "id": "crs-4",
+        "title": "MIS Executive Internship Certificate",
+        "provider": "Unified Mentor"
+      },
+      {
+        "id": "crs-5",
+        "title": "Google AI Essential",
+        "provider": "Coursera"
+      },
+      {
+        "id": "crs-6",
+        "title": "AI ChatGPT, Midjourney Prompt Mastery",
+        "provider": "Udemy"
+      },
+      {
+        "id": "crs-7",
+        "title": "Business Analytics Training (8 weeks)",
+        "provider": "Internshala"
+      }
+    ],
+    "analyticalProjects": [
+      {
+        "id": "ap-1",
+        "title": "Analysis of Marketing Strategy & Customer Preferences (Netflix)",
+        "summary": "Performed comprehensive data preprocessing, analysis, and visualization with Python, identifying subscription trends and user behavior."
+      },
+      {
+        "id": "ap-2",
+        "title": "Analysis of Coffee Sales",
+        "summary": "Delivered insights into sales performance and customer purchasing behavior by leveraging Python for processing and visual storytelling."
+      },
+      {
+        "id": "ap-3",
+        "title": "Analysis of Amazon Sales",
+        "summary": "Used Python (Pandas, NumPy) for data cleaning and developed Power BI dashboards to forecast revenue and sales trends."
+      }
+    ],
+    "skills": {
+      "designAndCreative": [
+        "UI/UX Design",
+        "User Flows & Wireframing",
+        "Visual Hierarchy",
+        "Photography",
+        "Fine-Art Drawing"
+      ],
+      "analyticalTools": [
+        "AI Using Python",
+        "Power BI",
+        "Tableau",
+        "Weka",
+        "Exploratory Data Analysis"
+      ],
+      "officeSuite": [
+        "Excel (Advanced)",
+        "Word (Advanced)",
+        "PowerPoint (Advanced)"
+      ],
+      "softSkills": [
+        "Problem Solving",
+        "Adaptability",
+        "Effective Communication",
+        "Team Work"
+      ]
+    },
+    "languages": [
+      "English",
+      "Hindi",
+      "Bengali"
+    ]
+  },
+  "workflowSteps": [
+    {
+      "id": "wf-1",
+      "stepNumber": "01",
+      "title": "Empathy & Data Discovery",
+      "subtitle": "User Research • Quantitative Insights",
+      "description": "Leveraging marketing psychology and analytics to map real user friction points before sketching a single screen."
+    },
+    {
+      "id": "wf-2",
+      "stepNumber": "02",
+      "title": "Wireframing & 3D Flows",
+      "subtitle": "Information Architecture • Sketching",
+      "description": "Translating raw ideas from hand-drawn sketchbook studies into structured user journeys and interactive wireframes."
+    },
+    {
+      "id": "wf-3",
+      "stepNumber": "03",
+      "title": "Visual Craft & Prototype",
+      "subtitle": "UI Systems • Motion • Usability",
+      "description": "Applying photographic lighting discipline, color balance, and micro-interactions to deliver crisp, accessible interfaces."
+    }
+  ],
+  "categories": {
+    "photography": {
+      "id": "photography",
+      "label": "Photography Work & Samples",
+      "shortLabel": "Photography",
+      "tagline": "Street • Nature • Architectural Light",
+      "description": "Visual storytelling through atmospheric blue-hour street frames, high-altitude landscapes, and minimalist shadow geometry.",
+      "items": [
+        {
+          "id": "photo-1",
+          "title": "Monsoon Tram Reflections",
+          "subtitle": "Blue-Hour Street Narrative",
+          "tag": "Street Photography",
+          "year": "2026",
+          "tools": "35mm f/1.4 • Natural Neon Reflection",
+          "imageUrl": "/uploads/samples/street-monsoon.jpg",
+          "summary": "Captured during late-evening monsoon rain, balancing cool emerald ambient reflections with warm streetlamp highlights along classic tram tracks.",
+          "details": [
+            "Focuses on leading lines created by wet steel tram rails guiding the eye toward the illuminated silhouette.",
+            "Color-graded to preserve deep shadow detail while keeping emerald and amber highlights luminous.",
+            "Sample showcase piece — upload or replace with your own original photographs anytime from the Admin Portal."
+          ],
+          "workflow": [
+            "Location Scouting",
+            "Manual Low-Light Exposure",
+            "Tonal Color Grading"
+          ],
+          "projectUrl": ""
+        },
+        {
+          "id": "photo-2",
+          "title": "Dawn Over Misty Ridge",
+          "subtitle": "Atmospheric Mountain Study",
+          "tag": "Nature & Landscape",
+          "year": "2026",
+          "tools": "70-200mm Telephoto • Golden Hour",
+          "imageUrl": "/uploads/samples/misty-ridge.jpg",
+          "summary": "Layered mountain ridges emerging through drifting morning valley mist as early sunlight breaks across pine silhouettes.",
+          "details": [
+            "Uses telephoto compression to stack foreground pine silhouettes against soft atmospheric mist layers.",
+            "Explores high-dynamic-range tonal balance between deep forest shadows and crisp morning highlights.",
+            "Sample showcase piece — editable and replaceable in the Admin Portal."
+          ],
+          "workflow": [
+            "Sunrise Timing",
+            "Telephoto Framing",
+            "Luminance Balancing"
+          ],
+          "projectUrl": ""
+        },
+        {
+          "id": "photo-3",
+          "title": "Brutalist Light Geometry",
+          "subtitle": "Minimalist Architectural Form",
+          "tag": "Fine-Art Architecture",
+          "year": "2025",
+          "tools": "50mm Prime • Monochrome Contrast",
+          "imageUrl": "/uploads/samples/architectural-shadow.jpg",
+          "summary": "Sweeping concrete curves sliced by hard midday sunlight, anchored by a lone distant silhouette for scale and human proportion.",
+          "details": [
+            "Studies negative space, rhythm, and contrast — compositional principles directly applied in UI layout design.",
+            "Intentional placement of the human figure along the golden-ratio intersection.",
+            "Sample showcase piece — editable and replaceable in the Admin Portal."
+          ],
+          "workflow": [
+            "Shadow Mapping",
+            "Geometric Composition",
+            "Monochrome Dodge & Burn"
+          ],
+          "projectUrl": ""
+        }
+      ]
+    },
+    "drawings": {
+      "id": "drawings",
+      "label": "Drawings Work & Samples",
+      "shortLabel": "Drawings",
+      "tagline": "Charcoal • Ink • Concept Studies",
+      "description": "Hand-crafted graphite, fine-liner ink, and atmospheric concept studies exploring perspective, texture, and form.",
+      "items": [
+        {
+          "id": "draw-1",
+          "title": "Heritage Staircase Chiaroscuro",
+          "subtitle": "Charcoal & Graphite Architecture",
+          "tag": "Charcoal Study",
+          "year": "2026",
+          "tools": "2B–8B Graphite & Compressed Charcoal on Cotton Paper",
+          "imageUrl": "/uploads/samples/charcoal-architecture.jpg",
+          "summary": "Classical architectural study capturing dramatic spiral perspective, ornate ironwork, and deep tonal transitions across carved stonework.",
+          "details": [
+            "Built from two-point perspective construction lines before layering cross-hatched midtones and deep charcoal blacks.",
+            "Demonstrates spatial depth control that informs 3D visual hierarchy in digital interfaces.",
+            "Sample showcase piece — upload your own drawings anytime from the Admin Portal."
+          ],
+          "workflow": [
+            "Perspective Grid",
+            "Cross-Hatching",
+            "Kneaded Eraser Highlights"
+          ],
+          "projectUrl": ""
+        },
+        {
+          "id": "draw-2",
+          "title": "Emerald Botanical & Luna Moth",
+          "subtitle": "Fine-Liner Ink & Wash",
+          "tag": "Ink Illustration",
+          "year": "2025",
+          "tools": "0.1mm–0.5mm Archival Fineliners & Emerald Wash",
+          "imageUrl": "/uploads/samples/ink-botanical.jpg",
+          "summary": "Detailed stippled ink illustration combining organic botanical structure with delicate translucent emerald watercolor accents.",
+          "details": [
+            "Micro-stippling technique used to create subtle volume and organic texture without heavy outlines.",
+            "Balanced asymmetrical composition leaving breathing room across archival paper.",
+            "Sample showcase piece — editable and replaceable in the Admin Portal."
+          ],
+          "workflow": [
+            "Pencil Underdrawing",
+            "Stippled Ink Linework",
+            "Translucent Color Wash"
+          ],
+          "projectUrl": ""
+        },
+        {
+          "id": "draw-3",
+          "title": "Visor Reflection Study",
+          "subtitle": "Atmospheric Concept Sketch",
+          "tag": "Concept Art",
+          "year": "2026",
+          "tools": "Digital Charcoal & Rim-Light Study",
+          "imageUrl": "/uploads/samples/concept-nebula-study.svg",
+          "summary": "Minimalist high-contrast concept illustration exploring curved specular highlights and emerald light bounce on dark surfaces.",
+          "details": [
+            "Focuses on edge lighting, glass curvature reflections, and clean silhouette readability.",
+            "Directly inspires dark-mode glassmorphic UI surfaces and glowing accent treatments.",
+            "Sample showcase piece — editable and replaceable in the Admin Portal."
+          ],
+          "workflow": [
+            "Silhouette Block-In",
+            "Surface Specular Pass",
+            "Atmospheric Rim Glow"
+          ],
+          "projectUrl": ""
+        }
+      ]
+    },
+    "uiux": {
+      "id": "uiux",
+      "label": "UI/UX Designer Works & Projects",
+      "shortLabel": "UI/UX Design",
+      "tagline": "Case Studies • Systems • Prototypes",
+      "description": "Human-centered product design projects combining user research, interactive wireflows, design systems, and data-rich dashboards.",
+      "items": [
+        {
+          "id": "uiux-1",
+          "title": "AetherFolio Analytics Terminal",
+          "subtitle": "Dark-Mode Fintech Portfolio UI",
+          "tag": "Web App Case Study",
+          "year": "2026",
+          "tools": "Figma • Auto-Layout • Data Visualization UX",
+          "imageUrl": "/uploads/samples/uiux-fintech-dashboard.jpg",
+          "summary": "Redesigned a complex multi-asset financial analytics interface to reduce cognitive load while preserving real-time telemetry density.",
+          "details": [
+            "Problem: First-time users struggled to scan portfolio health versus live market charts on cluttered legacy dashboards.",
+            "Solution: Introduced a clear 3-tier hierarchy with glowing emerald semantic states, scannable KPI cards, and progressive disclosure.",
+            "Informed by my Power BI & Tableau analytical background to ensure chart legibility and clean grid alignment."
+          ],
+          "workflow": [
+            "User Flow Audit",
+            "Low-Fi Wireframes",
+            "High-Fi Glassmorphic UI",
+            "Interactive Prototype"
+          ],
+          "projectUrl": ""
+        },
+        {
+          "id": "uiux-2",
+          "title": "PulseWell Biometric Companion",
+          "subtitle": "Mobile Wellness & Habit UX",
+          "tag": "Mobile App Design",
+          "year": "2026",
+          "tools": "Figma • Mobile Interaction Design • WCAG AA",
+          "imageUrl": "/uploads/samples/uiux-mobile-wellness.svg",
+          "summary": "End-to-end mobile experience helping busy professionals track recovery readiness, guided breathing sessions, and daily streaks.",
+          "details": [
+            "Designed 48px minimum touch targets and calm dark-mode palettes optimized for evening wind-down usage.",
+            "Simplified biometric HRV trends into an immediately readable 92% readiness ring with actionable micro-copy.",
+            "Validated screen flow hierarchy across onboarding, focus session start, and streak retention loops."
+          ],
+          "workflow": [
+            "Persona Mapping",
+            "Information Architecture",
+            "Mobile UI Kit",
+            "Usability Walkthrough"
+          ],
+          "projectUrl": ""
+        },
+        {
+          "id": "uiux-3",
+          "title": "Obsidian Emerald Design System",
+          "subtitle": "Scalable Component & Token Library",
+          "tag": "Design System",
+          "year": "2026",
+          "tools": "Figma Variables • 8pt Grid • Design Tokens",
+          "imageUrl": "/uploads/samples/uiux-design-system.svg",
+          "summary": "A modular dark-surface design system featuring semantic color tokens, accessible contrast pairings, and 48+ reusable component variants.",
+          "details": [
+            "Defined strict surface elevation steps (#030506 to #0B241C) paired with high-contrast mint/emerald interactive states.",
+            "Built responsive typography scales and button states (default, hover, focus-visible, disabled) ready for React handoff.",
+            "Documented spacing tokens and component anatomy for seamless designer-to-developer collaboration."
+          ],
+          "workflow": [
+            "Token Architecture",
+            "Typography Scale",
+            "Component Variants",
+            "Developer Handoff Spec"
+          ],
+          "projectUrl": ""
+        }
+      ]
+    }
+  }
+}

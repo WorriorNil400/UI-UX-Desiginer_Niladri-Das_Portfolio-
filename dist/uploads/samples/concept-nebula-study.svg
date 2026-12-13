@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#0a3326"/>
+      <stop offset="52%" stop-color="#05130f"/>
+      <stop offset="100%" stop-color="#030506"/>
+    </radialGradient>
+    <linearGradient id="visor" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6ee7b7"/>
+      <stop offset="45%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#022c22"/>
+    </linearGradient>
+    <linearGradient id="hatch" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d1fae5" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#065f46" stop-opacity="0.1"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bgGlow)"/>
+  <g opacity="0.22" stroke="#34d399" stroke-width="1">
+    <circle cx="600" cy="360" r="320" fill="none" stroke-dasharray="6 10"/>
+    <circle cx="600" cy="360" r="260" fill="none"/>
+    <line x1="120" y1="360" x2="1080" y2="360"/>
+    <line x1="600" y1="40" x2="600" y2="680"/>
+  </g>
+  <g fill="#a7f3d0" opacity="0.55">
+    <circle cx="190" cy="140" r="2.2"/><circle cx="290" cy="90" r="1.4"/><circle cx="940" cy="150" r="2.5"/>
+    <circle cx="1010" cy="240" r="1.6"/><circle cx="880" cy="560" r="2"/><circle cx="240" cy="590" r="1.8"/>
+    <circle cx="420" cy="120" r="1.2"/><circle cx="760" cy="110" r="1.6"/>
+  </g>
+  <!-- Stylized Ink + Charcoal Helmet Study -->
+  <path d="M405 595 C410 470, 465 445, 600 445 C735 445, 790 470, 795 595 Z" fill="#07120f" stroke="#34d399" stroke-width="2" opacity="0.95"/>
+  <ellipse cx="600" cy="335" rx="165" ry="185" fill="#0b1512" stroke="#d1fae5" stroke-width="2.5"/>
+  <path d="M442 300 C455 215, 520 175, 600 175 C680 175, 745 215, 758 300 C768 365, 725 435, 600 435 C475 435, 432 365, 442 300 Z" fill="url(#visor)" filter="url(#glow)" opacity="0.9"/>
+  <!-- Crosshatch shading lines -->
+  <g stroke="#022c22" stroke-width="2" opacity="0.55">
+    <path d="M470 350 Q600 390 730 340" fill="none"/>
+    <path d="M485 375 Q600 412 715 368" fill="none"/>
+    <path d="M510 398 Q600 426 690 392" fill="none"/>
+  </g>
+  <!-- Rim light highlights -->
+  <path d="M478 265 C515 208, 610 192, 685 224" fill="none" stroke="#ecfdf5" stroke-width="4" stroke-linecap="round" opacity="0.8"/>
+  <path d="M495 292 C520 258, 565 245, 610 248" fill="none" stroke="#ecfdf5" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+  <g stroke="url(#hatch)" stroke-width="1.4" opacity="0.65">
+    <line x1="430" y1="490" x2="465" y2="575"/><line x1="450" y1="482" x2="485" y2="575"/>
+    <line x1="770" y1="490" x2="735" y2="575"/><line x1="750" y1="482" x2="715" y2="575"/>
+  </g>
+</svg>
